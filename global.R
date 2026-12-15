@@ -18,6 +18,7 @@ shhh(library(testthat))
 shhh(library(shinytest2))
 shhh(library(shinyWidgets))
 shhh(library(shinydashboard))
+shhh(library(dfeshiny))
 shhh(library(shinyGovstyle))
 shhh(library(bslib))
 shhh(library(dplyr))
@@ -27,7 +28,10 @@ shhh(library(DT))
 shhh(library(shinyvalidate))
 shhh(library(metathis))
 shhh(library(reactable))
-shhh(library(dfeshiny))
+
+if (FALSE) {
+  shhh(library(rsconnect))
+}
 
 # Functions ---------------------------------------------------------------------------------
 
